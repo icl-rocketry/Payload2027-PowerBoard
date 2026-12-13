@@ -1,0 +1,24 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ad559751-fe3e-43d2-bfbb-38717c8f4ff6")
+	(paper "A4")
+	(lib_symbols)
+	(text "Hello"
+		(exclude_from_sim no)
+		(at 145.288 106.172 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c12d4935-9d3d-4a41-8f22-805a6fc84ad4")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
